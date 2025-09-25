@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pharmacy Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="cart2.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid mx-3">
+    <a class="navbar-brand me-4" href="#">
+      <span class="fs-4">MediCare</span>
+    </a>
+
+    <!-- Mobile Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <div class="d-flex align-items-center me-4">
+        <i class="bi bi-geo-alt-fill me-2 text-secondary"></i>
+        <div class="dropdown">
+          <a class="nav-link dropdown-toggle text-dark" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Doha Qatar
+          </a>
+          
+        </div>
+      </div>
+
+      <!-- Search -->
+      <div class="d-flex align-items-center flex-grow-1 mx-4 position-relative">
+        <input class="form-control me-2 ps-5" type="search" placeholder="Medicine and health care items" aria-label="Search">
+        <div class="search-icon">
+          <i class="bi bi-search"></i>
+        </div>
+      </div>
+
+      <!-- Right Links -->
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+        <li class="nav-item me-3 position-relative">
+          <div class="dropdown">
+    <select class="dropbtn">
+    <div class="dropdown-content">
+      <option><a href="bone and join care.html">Health Care Service</a></option>
+      <option><a href="#">Bone & Join Care</a></option>
+      <option><a href="#">Diabetes Care</a></option>
+      <option><a href="#">Kidney Care</a></option>
+      <option><a href="#">Liver Care</a></option>
+      <option><a href="#">Respirotory care</a></option>
+      <option><a href="#">Eye Care</a></option>
+    </div>
+    </select>
+  </div>
+        <li class="nav-item me-3">
+          <a class="nav-link offers-link" href="#">
+          </a>
+        <li class="bi bi-gear-wide-connected"><a class="nav-link" href="offer.html">Offer</a></li> 
+        <li class="nav-item me-3"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item me-3"><a class="nav-link" href="home.html">Contact Us</a></li>
+        <li class="nav-item me-3"><a class="nav-link" href="login.html"><i class="bi bi-person"></i> Login</a></li>
+        <li class="nav-item me-3"><a class="nav-link" href="cart.html"><i class="bi bi-cart"></i> Cart</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+        
+    </style>
+</head>
+<body>
+    
+    <div class="shipping-progress">
+        <div class="container">
+            <div class="row text-center progress-container">
+                <div class="col-md-3">
+                    <div class="progress-step completed">
+                        <div class="progress-step-circle">1</div>
+                        <div class="progress-step-text">Cart</div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="progress-step active">
+                        <div class="progress-step-circle">2</div>
+                        <div class="progress-step-text">Shipping & Billing</div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="progress-step">
+                        <div class="progress-step-circle">3</div>
+                        <div class="progress-step-text">Payment</div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <div class="container cart-content">
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb bg-transparent p-0">
+                <li class="breadcrumb-item"><a href="#" class="text-success">Home</a></li>
+                <li class="breadcrumb-item"><a href="#" class="text-success">Cart</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Shipping Cart</li>
+            </ol>
+        </nav>
+
+        <div class="row">
+            <div class="col-lg-7">
+                <div class="shipping-details-card">
+                    <h5 class="fw-bold mb-4">Shipping Method</h5>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="radio" name="shippingMethod" id="standardDelivery" checked>
+                        <label class="form-check-label" for="standardDelivery">
+                            Select Shipping Method
+                        </label>
+                    </div>
+                    <div class="form-check mb-4">
+                        <input class="form-check-input" type="radio" name="shippingMethod" id="expressDelivery">
+                        <label class="form-check-label" for="expressDelivery">
+                            Delivery
+                        </label>
+                    </div>
+
+                    <h5 class="fw-bold mb-3">Order notes (Optional)</h5>
+                    <textarea class="form-control" rows="5" placeholder=""></textarea>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="order-summary-card">
+                    <h5 class="fw-bold mb-4">Order Summary</h5>
+                    <div class="order-summary-item">
+                        <span>Sub total</span>
+                        <span>$100.00</span>
+                    </div>
+                    <div class="order-summary-item">
+                        <span>Shipping</span>
+                        <span>$5.00</span>
+                    </div>
+                    <div class="order-summary-item">
+                        <span>Discount on product</span>
+                        <span>-</span>
+                    </div>
+                    <div class="order-summary-item mb-4">
+                        <span>Coupon discount</span>
+                        <span>0</span>
+                    </div>
+                    <div class="order-summary-total d-flex justify-content-between mb-4">
+                        <strong>Total</strong>
+                        <strong>$105.00</strong>
+                    </div>
+
+                    <div class="d-flex justify-content-center align-items-center mb-4">
+                        <div class="text-center me-3">
+                            <img src="https://via.placeholder.com/30x20?text=Visa" alt="Visa" class="guarantee-icons">
+                            <small class="d-block">COD Payment</small>
+                        </div>
+                        <div class="text-center me-3">
+                            <img src="https://via.placeholder.com/30x20?text=Card" alt="24 Hours Return" class="guarantee-icons">
+                            <small class="d-block">24 Hours Return</small>
+                        </div>
+                        <div class="text-center">
+                            <img src="https://via.placeholder.com/30x20?text=Safe" alt="100% Authentic" class="guarantee-icons">
+                            <small class="d-block">100% Authentic</small>
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-2 mb-3">
+                        <button class="btn btn-proceed"><a href="cart3.html">Proceed to Next</a></button>
+                    </div>
+                    <div class="text-center">
+                        <a href="#" class="continue-shopping text-decoration-none">← Continue Shopping</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<footer class="footer">
+    <div class="container">
+      <div class="row">
+        
+        <div class="col-md-3">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Social Good</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-md-3">
+          <h5>Community</h5>
+          <ul>
+            <li><a href="#">Medicare of Business</a></li>
+            <li><a href="#">2025 Creator Report</a></li>
+            <li><a href="#">Charities</a></li>
+            <li><a href="#">Profile Directory</a></li>
+            <li><a href="#">Explore Templates</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-md-3">
+          <h5>Customer Service</h5>
+          <ul>
+            <li><a href="#">Return Policy</a></li>
+            <li><a href="#">Our Stores</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-md-3">
+          <h5>Contact Us</h5>
+          <p>No.222 Victoria Island</p>
+          <p>SalesNo: 566464941</p>
+          <p>Customer Care: 1800 00 001</p>
+          <p>Email: info@medicare.com</p>
+          
+          <form class="d-flex flex-column">
+            <input type="email" class="form-control mb-2" placeholder="Email address">
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="checkbox" id="terms">
+              <label class="form-check-label" for="terms">
+                I accept terms and conditions & privacy policy
+              </label>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Payment Logos -->
+      <div class="row mt-4">
+        <div class="col-md-6">
+          <img src="" width="40" alt="Google Pay">
+          <span class="ms-2">Google Pay</span>
+        </div>
+        <div class="col-md-6">
+          <img src="" width="60" alt="Paytm">
+        </div>
+      </div>
+      <!-- Social Icons -->
+      <div class="social-icons mt-4 text-center">
+        <a href="#" class="youtube"><i class="fab fa-youtube"></i></a>
+        <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="snapchat"><i class="fab fa-snapchat-ghost"></i></a>
+        <a href="#" class="twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="google"><i class="fab fa-google-plus-g"></i></a>
+        <a href="#" class="skype"><i class="fab fa-skype"></i></a>
+        <a href="#" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+
+      <div class="footer-bottom">
+        © 2025 Medicare. All rights reserved.
+      </div>
+    </div>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>

@@ -1,0 +1,230 @@
+.footer {
+      background: #f8f9fa;
+      padding: 40px 20px;
+      border: 30px green solid;
+      border-radius: 30px;
+    }
+    .footer h5 {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    .footer ul {
+      list-style: none;
+      padding: 0;
+    }
+    .footer ul li {
+      margin-bottom: 8px;
+    }
+    .footer ul li a {
+      text-decoration: none;
+      color: #333;
+    }
+    .footer ul li a:hover {
+      text-decoration: underline;
+    }
+    .social-icons a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin: 5px;
+      font-size: 18px;
+    }
+    
+    .social-icons .youtube { background: #ff0000; }
+    .social-icons .facebook { background: #1877f2; }
+    .social-icons .instagram { background: #e1306c; }
+    .social-icons .snapchat { background: #fffc00; color: #000; }
+    .social-icons .twitter { background: #1da1f2; }
+    .social-icons .google { background: #db4437; }
+    .social-icons .skype { background: #00aff0; }
+    .social-icons .whatsapp { background: #25d366; }
+    .footer-bottom {
+      border-top: 1px solid #ddd;
+      padding-top: 15px;
+      margin-top: 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+    }
+    body {
+      
+      overflow-x: hidden;
+    }
+    .navbar {
+      background-color:rgb(160, 243, 167);
+      box-shadow: 0 4px 6px -6px #222;
+    }
+    .navbar-brand {
+      color: #1a7e1a !important;
+      font-weight: bold;
+    }
+    .form-control {
+      border-radius: 50px;
+      border: 1px solid #1a7e1a;
+    }
+    .search-icon {
+      color: white;
+      border-radius: 50%;
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      left: 0.1px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+    }
+    .nav-link {
+      color: #6c757d !important;
+      font-weight: 500;
+      position: relative;
+    }
+    .nav-link.active {
+      color: #1a7e1a !important;
+    }
+    .nav-link:hover {
+      color: #1a7e1a !important;
+    }
+    .offers-link {
+      color: #e65200 !important;
+    }
+    .new-badge {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #e65200;
+      color: white;
+      font-size: 0.7rem;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .dropdown-toggle::after {
+      display: none;
+    }
+body {
+            font-family: Arial, sans-serif;
+           
+        }
+        .shipping-progress {
+            background-color: #e6ffe6;
+            padding: 15px 0;
+            margin-bottom: 30px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+        .progress-step {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            position: relative;
+        }
+        .progress-step-circle {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: #ccc;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            z-index: 1;
+        }
+        .progress-step-text {
+            margin-top: 5px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+        .progress-step.active .progress-step-circle {
+            background-color: #28a745;
+        }
+        .progress-step.active .progress-step-text {
+            color: #28a745;
+        }
+        .progress-step.completed .progress-step-circle {
+            background-color: #28a745;
+        }
+        .progress-container {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .progress-container .col-md-3:not(:last-child) .progress-step::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            background-color: #ccc;
+            left: 50%;
+            top: 15px;
+            transform: translateX(0%);
+            z-index: -1;
+        }
+        .progress-container .col-md-3:not(:last-child) .progress-step.active::after,
+        .progress-container .col-md-3:not(:last-child) .progress-step.completed::after {
+            background-color: #28a745;
+        }
+        .cart-content {
+            padding: 30px 0;
+        }
+        .shipping-details-card {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            padding: 25px;
+            margin-bottom: 20px;
+            min-height: 400px;
+        }
+        .order-summary-card {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+        .order-summary-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        .order-summary-item strong {
+            font-weight: 600;
+        }
+        .order-summary-total {
+            border-top: 1px dashed #e0e0e0;
+            padding-top: 15px;
+            margin-top: 15px;
+            font-size: 1.2rem;
+        }
+        .guarantee-icons img {
+            height: 25px;
+            margin-right: 10px;
+        }
+        .btn-proceed {
+            background-color: #28a745;
+            color: #fff;
+            font-weight: bold;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-size: 1.1rem;
+        }
+        .btn-proceed:hover {
+            background-color: #218838;
+            color: #fff;
+        }
+        .continue-shopping {
+            color: #28a745;
+            font-size: 0.9rem;
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }

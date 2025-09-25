@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pharmacy Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid mx-3">
+    <a class="navbar-brand me-4" href="#">
+      <span class="fs-4">MediCare</span>
+    </a>
+
+    <!-- Mobile Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <div class="d-flex align-items-center me-4">
+        <i class="bi bi-geo-alt-fill me-2 text-secondary"></i>
+        <div class="dropdown">
+          <a class="nav-link dropdown-toggle text-dark" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Doha Qatar
+          </a>
+          
+        </div>
+      </div>
+
+      <!-- Search -->
+      <div class="d-flex align-items-center flex-grow-1 mx-4 position-relative">
+        <input class="form-control me-2 ps-5" type="search" placeholder="Medicine and health care items" aria-label="Search">
+        <div class="search-icon">
+          <i class="bi bi-search"></i>
+        </div>
+      </div>
+
+      <!-- Right Links -->
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+        <li class="nav-item me-3 position-relative">
+          <div class="dropdown">
+    <select class="dropbtn">
+    <div class="dropdown-content">
+      <option><a href="bone and join care.html">Health Care Service</a></option>
+      <option><a href="#">Bone & Join Care</a></option>
+      <option><a href="#">Diabetes Care</a></option>
+      <option><a href="#">Kidney Care</a></option>
+      <option><a href="#">Liver Care</a></option>
+      <option><a href="#">Respirotory care</a></option>
+      <option><a href="#">Eye Care</a></option>
+    </div>
+    </select>
+  </div>
+        <li class="nav-item me-3">
+          <a class="nav-link offers-link" href="#">
+          </a>
+        <li class="bi bi-gear-wide-connected"><a class="nav-link" href="offer.html">Offer</a></li> 
+        <li class="nav-item me-3"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item me-3"><a class="nav-link" href="home.html">Contact Us</a></li>
+        <li class="nav-item me-3"><a class="nav-link" href="login.html"><i class="bi bi-person"></i> Login</a></li>
+        <li class="nav-item me-3"><a class="nav-link" href="cart.html"><i class="bi bi-cart"></i> Cart</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <div class="container mt-3">
+        <!-- Breadcrumb -->
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#" class="text-primary">Back home</a></li>
+                <li class="breadcrumb-item active text-danger" aria-current="page">Shipping Cart</li>
+            </ol>
+        </nav>
+
+        <!-- Stepper -->
+        <div class="progress-container">
+            <div class="text-center">
+                <div class="step active"></div>
+                <div class="step-label">Cart</div>
+            </div>
+            <div class="text-center">
+                <div class="step"></div>
+                <div class="step-label">Shipping and Billing</div>
+            </div>
+            <div class="text-center">
+                <div class="step"></div>
+                <div class="step-label">Payment</div>
+            </div>
+        </div>
+    </div>
+    <div class="container my-5">
+        <div class="row g-4">
+
+            <!-- Cart Section -->
+            <div class="col-lg-8">
+                <div class="cart-box">
+                    <table class="table align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Product</th>
+                                <th>Quantity</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Product 1 -->
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="c1.webp" class="me-3 rounded" alt="Vital Protein" width="100"
+                                            height="100">
+                                        <div>
+                                            <h6 class="mb-1">Vital Protein Strawberry</h6>
+                                            <small>$150.00</small><br>
+                                            <a href="#" class="text-danger small">Remove</a>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="input-group" style="width:120px;">
+                                        <button class="btn btn-outline-secondary">-</button>
+                                        <input type="text" class="form-control text-center" value="1">
+                                        <button class="btn btn-outline-secondary">+</button>
+                                    </div>
+                                </td>
+                                <td>$150.00</td>
+                            </tr>
+
+                            <!-- Product 2 -->
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="c2.webp" class="me-3 rounded" alt="Royal Cookies" width="100"
+                                            height="100">
+                                        <div>
+                                            <h6 class="mb-1">Royal Cookies</h6>
+                                            <small>$18.00</small><br>
+                                            <a href="#" class="text-danger small">Remove</a>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="input-group" style="width:120px;">
+                                        <button class="btn btn-outline-secondary">-</button>
+                                        <input type="text" class="form-control text-center" value="1">
+                                        <button class="btn btn-outline-secondary">+</button>
+                                    </div>
+                                </td>
+                                <td>$18.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="col-lg-4">
+                <div class="order-summary">
+                    <h5>Order Summary</h5>
+                    <div class="d-flex justify-content-between">
+                        <span>Sub total</span>
+                        <span>$168.00</span>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <span>Tax</span>
+                        <span>$25.00</span>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <span>Shipping</span>
+                        <span>$15.00</span>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <span>Discount on product</span>
+                        <span>$0.00</span>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <span>Coupon discount</span>
+                        <span>$0.00</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between fw-bold">
+                        <span>Total</span>
+                        <span>$208.00</span>
+                    </div>
+                    <button class="btn checkout-btn w-100 mt-3"><a href="cart2.html">Check Out</a></button>
+                    <div class="text-center mt-2">
+                        <a href="#">&#8249; Continue Shopping</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Row -->
+        <div class="row text-center features mt-4">
+            <div class="col-md-3">
+                <img src="https://img.icons8.com/color/48/delivery.png" />
+                <p>Fast Delivery all<br>across the country</p>
+            </div>
+            <div class="col-md-3">
+                <img src="https://img.icons8.com/color/48/secured-letter.png" />
+                <p>Safe Payment</p>
+            </div>
+            <div class="col-md-3">
+                <img src="https://img.icons8.com/color/48/return-purchase.png" />
+                <p>24 hours Return<br>Policy</p>
+            </div>
+            <div class="col-md-3">
+                <img src="https://img.icons8.com/color/48/guarantee.png" />
+                <p>100% Authentic<br>Products</p>
+            </div>
+        </div>
+    </div>
+    <div class="container my-5">
+        <h4 class="mb-4 text-success fw-bold">Related Products</h4>
+        <div class="row g-4">
+
+            <!-- Product 1 -->
+            <div class="col-md-4">
+                <div class="product-card">
+                    <span class="discount-badge">20% Off</span>
+                    <img src="health.jpg" class="product-img" alt="Dietary Supplements">
+                    <h6 class="mt-3 fw-bold">Dietary Supplements<br>Health Products</h6>
+                    <p class="text-muted mb-1">Nutrition</p>
+                    <p class="fw-bold">$38.00</p>
+                    <button class="add-btn">+</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-md-4">
+                <div class="product-card">
+                    <img src="gloves.jpg" class="product-img" alt="Nitrile Gloves">
+                    <h6 class="mt-3 fw-bold">Nitrile Disposable<br>Gloves 100</h6>
+                    <p class="text-muted mb-1">Health Care</p>
+                    <p class="fw-bold">$18.00</p>
+                    <button class="add-btn">+</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-md-4">
+                <div class="product-card">
+                    <img src="pediasure.jpg" class="product-img" alt="Women Multivitamin">
+                    <h6 class="mt-3 fw-bold">Women Multi-vitamin<br>A, Biotin, Cranberry</h6>
+                    <p class="text-muted mb-1">Wellness</p>
+                    <p class="fw-bold">$138.00</p>
+                    <button class="add-btn">+</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="container my-4">
+        <div class="row text-center text-md-start info-bar">
+
+            <div class="col-md-3 col-6 mb-3 mb-md-0">
+                <div class="info-title">Fast Delivery</div>
+                <div class="info-text">We’ll deliver your order within two hours maximum.</div>
+            </div>
+
+            <div class="col-md-3 col-6 mb-3 mb-md-0">
+                <div class="info-title">Easy Returns</div>
+                <div class="info-text">Not happy with your order, enjoy our easy returns process.</div>
+            </div>
+
+            <div class="col-md-3 col-6 mb-3 mb-md-0">
+                <div class="info-title">Live Support</div>
+                <div class="info-text">MediCare’s support agents are available 24 hours to help.</div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="info-title">Cash on Delivery</div>
+                <div class="info-text">Skip the online payment and pay on delivery.</div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        
+        <div class="col-md-3">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Social Good</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-md-3">
+          <h5>Community</h5>
+          <ul>
+            <li><a href="#">Medicare of Business</a></li>
+            <li><a href="#">2025 Creator Report</a></li>
+            <li><a href="#">Charities</a></li>
+            <li><a href="#">Profile Directory</a></li>
+            <li><a href="#">Explore Templates</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-md-3">
+          <h5>Customer Service</h5>
+          <ul>
+            <li><a href="#">Return Policy</a></li>
+            <li><a href="#">Our Stores</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-md-3">
+          <h5>Contact Us</h5>
+          <p>No.222 Victoria Island</p>
+          <p>SalesNo: 566464941</p>
+          <p>Customer Care: 1800 00 001</p>
+          <p>Email: info@medicare.com</p>
+          
+          <form class="d-flex flex-column">
+            <input type="email" class="form-control mb-2" placeholder="Email address">
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="checkbox" id="terms">
+              <label class="form-check-label" for="terms">
+                I accept terms and conditions & privacy policy
+              </label>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Payment Logos -->
+      <div class="row mt-4">
+        <div class="col-md-6">
+          <img src="" width="40" alt="Google Pay">
+          <span class="ms-2">Google Pay</span>
+        </div>
+        <div class="col-md-6">
+          <img src="" width="60" alt="Paytm">
+        </div>
+      </div>
+      <!-- Social Icons -->
+      <div class="social-icons mt-4 text-center">
+        <a href="#" class="youtube"><i class="fab fa-youtube"></i></a>
+        <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="snapchat"><i class="fab fa-snapchat-ghost"></i></a>
+        <a href="#" class="twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="google"><i class="fab fa-google-plus-g"></i></a>
+        <a href="#" class="skype"><i class="fab fa-skype"></i></a>
+        <a href="#" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+
+      <div class="footer-bottom">
+        © 2025 Medicare. All rights reserved.
+      </div>
+    </div>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

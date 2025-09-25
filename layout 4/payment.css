@@ -1,0 +1,70 @@
+body {
+      background: radial-gradient(circle, #333 60%, #222 100%);
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .success-card {
+      background: linear-gradient(180deg, #317732 0%, #fff 52%);
+      border-radius: 18px;
+      box-shadow: 0 6px 26px rgba(50,50,50,0.13);
+      max-width: 340px;
+      margin: auto;
+      padding: 36px 25px 24px 25px;
+      text-align: center;
+    }
+    .success-icon {
+      background: rgba(255,255,255,0.13);
+      border-radius: 50%;
+      width: 66px;
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px auto;
+      font-size: 2.9rem;
+      color: #fff;
+    }
+    .success-title {
+      color: #fff;
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+      margin-top: 8px;
+      letter-spacing: 1px;
+    }
+    .order-details {
+      background: #fff;
+      border-radius: 0 0 18px 18px;
+      margin: -24px -25px 0 -25px;
+      padding: 24px 18px 12px 18px;
+      box-shadow: 0 -1px 8px rgba(0,0,0,0.035);
+    }
+    .order-number {
+      color: #333;
+      font-size: 1rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+    .thank-you {
+      color: #222;
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+    .btn-continue {
+      background: #2c2b3d;
+      color: #fff;
+      font-weight: 600;
+      border-radius: 6px;
+      padding: 8px 34px;
+      border: none;
+      font-size: 1.1rem;
+      margin-bottom: 5px;
+      transition: background 0.2s;
+    }
+    .btn-continue:hover {
+      background: #39385a;
+      color: #fff;
+    }

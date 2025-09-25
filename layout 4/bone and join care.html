@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="bone and join care.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container-fluid">
+      <span class="brand-name me-4">MediCare</span>
+
+      <!-- Location Selector -->
+      <div class="dropdown me-3">
+        <button class="btn btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <i class="bi bi-geo-alt-fill"></i> Doha Qatar
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Doha</a></li>
+          <li><a class="dropdown-item" href="#">Al Rayyan</a></li>
+        </ul>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="position-relative me-4">
+        <i class="bi bi-search search-icon"></i>
+        <input type="text" class="form-control search-input" placeholder="Medicine and healthcare items">
+      </div>
+
+      <!-- Collapsible Items -->
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <!-- Healthcare Services -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              <span class="new-badge">New</span> Health Care Services
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Service 1</a></li>
+              <li><a class="dropdown-item" href="#">Service 2</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link text-danger" href="#"><i class="bi bi-percent"></i> Offers</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact Us</a>
+          </li>
+        </ul>
+
+        <!-- Right Icons -->
+        <div class="d-flex align-items-center gap-3">
+          <a href="#" class="icon-link"><i class="bi bi-person"></i> Login</a>
+          <a href="#" class="icon-link"><i class="bi bi-cart"></i> Cart</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div class="container-fluid mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h5><strong>Category Products</strong></h5>
+      <div>
+        <select class="form-select">
+          <option>Short By : Latest</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <div class="mb-3">
+      <button class="btn btn-light category-btn">Cardiology</button>
+      <button class="btn btn-light category-btn">Neurology</button>
+      <button class="btn btn-light category-btn">Pediatrics</button>
+      <button class="btn btn-light category-btn">Gastroenterology</button>
+      <button class="btn btn-light category-btn">Nephrology</button>
+      <button class="btn btn-light category-btn">Gynaecology</button>
+      <button class="btn btn-light category-btn">Orthopaedics</button>
+      <button class="btn btn-light category-btn">Urology</button>
+    </div>
+
+    <div class="row">
+      <!-- Sidebar -->
+      <div class="col-md-3">
+        <div class="filter-box">
+          <h6>Filter</h6>
+          <select class="form-select mb-3">
+            <option>Choose</option>
+          </select>
+          <h6>Categories</h6>
+          <ul class="list-unstyled">
+            <li><a href="#">Cardiology</a></li>
+            <li><a href="#">Paediatrics</a></li>
+            <li><a href="#">Nephrology</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Products -->
+      <div class="col-md-9">
+        <div class="row g-3">
+          <!-- Product 1 -->
+          <div class="col-md-4">
+            <div class="card product-card p-2">
+              <div class="discount-badge">20% Off</div>
+              <img src="https://via.placeholder.com/150" class="card-img-top" alt="Supplement">
+              <div class="card-body">
+                <h6 class="card-title">Dietary Supplements<br>Health Products</h6>
+                <p class="text-muted small mb-1">Nutrition</p>
+                <p><strong>$38.00</strong></p>
+                <button class="btn btn-success btn-sm rounded-circle">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="col-md-4">
+            <div class="card product-card p-2">
+              <img src="https://via.placeholder.com/150" class="card-img-top" alt="Gloves">
+              <div class="card-body">
+                <h6 class="card-title">Nitrile Disposable<br>gloves 100</h6>
+                <p class="text-muted small mb-1">Health Care</p>
+                <p><strong>$18.00</strong></p>
+                <button class="btn btn-success btn-sm rounded-circle">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="col-md-4">
+            <div class="card product-card p-2">
+              <img src="https://via.placeholder.com/150" class="card-img-top" alt="PediaSure">
+              <div class="card-body">
+                <h6 class="card-title">Women Multi-vitamin<br>A ,Biotin -cranberry</h6>
+                <p class="text-muted small mb-1">Wellness</p>
+                <p><strong>$138.00</strong></p>
+                <button class="btn btn-success btn-sm rounded-circle">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Add more products here... -->
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container-fluid mt-4">
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h5><strong>Category Products</strong></h5>
+      <div>
+        <select class="form-select">
+          <option>Short By : Latest</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    
+
+    
+          <h6 class="mt-3">Brands</h6>
+          <ul class="list-unstyled">
+            <li>Pfizer</li>
+            <li>gsk</li>
+            <li>Merck</li>
+          </ul>
+
+          <h6 class="mt-3">Price</h6>
+          <div class="d-flex align-items-center gap-2">
+            <input type="number" class="price-input" placeholder="0">
+            <span>To</span>
+            <input type="number" class="price-input" placeholder="100">
+            <button class="price-btn">➤</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Products -->
+      <div class="col-md-9">
+        <div class="row g-4">
+          <!-- Product 1 -->
+          <div class="col-md-4">
+            <div class="card product-card p-2">
+              <img
+                src="3.webp"
+                class="card-img-top" alt="Hand Soap">
+              <div class="card-body">
+                <h6 class="card-title">Antibacterial Liquid<br>Hand Soap</h6>
+                <p class="text-muted small mb-1">Hygiene</p>
+                <p><strong>$118.00</strong></p>
+                <button class="add-btn">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="col-md-4">
+            <div class="card product-card p-2">
+              <img src="8.webp" class="card-img-top"
+                alt="Breast Milk Storage">
+              <div class="card-body">
+                <h6 class="card-title">Breast Milk Storage</h6>
+                <p class="text-muted small mb-1">Baby Care</p>
+                <p><strong>$38.00</strong></p>
+                <button class="add-btn">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="col-md-4">
+            <div class="card product-card p-2">
+              <img
+                src="7.webp"
+                class="card-img-top" alt="Aptamil 500g">
+              <div class="card-body">
+                <h6 class="card-title">Aptamil 500g</h6>
+                <p class="text-muted small mb-1">Baby Care</p>
+                <p><strong>$18.00</strong></p>
+                <button class="add-btn">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Add more products similarly -->
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container py-4">
+    <div class="row g-4">
+
+      <!-- Product 1 -->
+      <div class="col-md-4">
+        <div class="product-card bg-white text-center">
+          <img
+            src="6.webp"
+            class="product-image" alt="Cromsol Eye Drop">
+          <h6 class="card-title">Cromsol Eye Drop 2%</h6>
+          <p class="text-muted small mb-1">Eye Care</p>
+          <p><strong>$38.00</strong></p>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-4">
+        <div class="product-card bg-white text-center">
+          <img src="5.webp" class="product-image"
+            alt="Calcium 200mg">
+          <h6 class="card-title">Calcium 200mg</h6>
+          <p class="text-muted small mb-1">Health Care</p>
+          <p><strong>$18.00</strong></p>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-4">
+        <div class="product-card bg-white text-center">
+          <img
+            src="4.webp"
+            class="product-image" alt="Eye Gel">
+          <h6 class="card-title">Cooling and Soothing<br>eye gel</h6>
+          <p class="text-muted small mb-1">Eye Care</p>
+          <p><strong>$138.00</strong></p>
+          <button class="add-full-btn">+ Add to Cart</button>
+          <div class="rating mt-2">
+            ★★★★★
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <div class="container py-5">
+    <div class="row g-4">
+
+      <!-- Strepsils -->
+      <div class="col-md-4">
+        <div class="product-card">
+          <img
+            src="3.webp"
+            alt="Strepsils" class="product-image" width="200" height="300">
+          <h6 class="card-title">Strepsils</h6>
+          <p class="text-muted small mb-1">General Care</p>
+          <p><strong>$38.00</strong></p>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+
+      <!-- Salonpas -->
+      <div class="col-md-4">
+        <div class="product-card">
+          <img
+            src="2.webp"
+            alt="Salonpas" class="product-image" width="200" height="300">
+          <h6 class="card-title">Salonpas Pain Relief</h6>
+          <p class="text-muted small mb-1">General Care</p>
+          <p><strong>$18.00</strong></p>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+
+      <!-- Panadol Extra -->
+      <div class="col-md-4">
+        <div class="product-card">
+          <img src="1.webp" alt="Panadol Extra"
+            class="product-image" width="200" height="300">
+          <h6 class="card-title">Panadol Extra</h6>
+          <p class="text-muted small mb-1">General Care</p>
+          <p><strong>$138.00</strong></p>
+          <button class="add-btn">+</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container footer mt-5">
+    <div class="row">
+      <!-- Company -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5>Company</h5>
+        <ul>
+          <li>About</li>
+          <li>Press</li>
+          <li>Careers</li>
+          <li>Social Good</li>
+        </ul>
+        <div class="payment-icons mt-4">
+          <img src="OIP (1).webp"
+            alt="Google Pay">
+        </div>
+      </div>
+
+      <!-- Community -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5>Community</h5>
+        <ul>
+          <li>Medicare of Business</li>
+          <li>2025 creator Report</li>
+          <li>Charities</li>
+          <li>Profile Directory</li>
+          <li>Explore Templates</li>
+        </ul>
+        <div class="payment-icons mt-4">
+          <img src="OIP (2).webp" alt="Paytm">
+        </div>
+      </div>
+
+      <!-- Customer Service -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5>Customer Service</h5>
+        <ul>
+          <li>Return Policy</li>
+          <li>Our Stores</li>
+          <li>FAQs</li>
+        </ul>
+        <div class="payment-icons mt-4">
+          <img src="OIP (2).jpeg" alt="Paytm">
+        </div>
+      </div>
+
+      <!-- Contact Us -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5>Contact Us</h5>
+        <ul>
+          <li>No.222 Victoria Island</li>
+          <li>SalesNo:566464941</li>
+          <li>Customer Care: 1800 00 001</li>
+          <li>info@medicare.com</li>
+        </ul>
+        <p class="mt-3">Stay tuned for latest updates and new features</p>
+
+        <!-- Subscription Form -->
+        <form class="d-flex subscribe-input">
+          <input type="email" class="form-control rounded-0 rounded-start" placeholder="Email address">
+          <button class="btn btn-warning rounded-0 rounded-end" type="submit">
+            <i class="fas fa-paper-plane me-2"></i> Subscribe
+          </button>
+        </form>
+
+        <!-- Terms checkbox -->
+        <div class="form-check mt-2">
+          <input class="form-check-input" type="checkbox" id="termsCheck">
+          <label class="form-check-label" for="termsCheck">
+            I accept terms and conditions<br> & privacy policy
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Bootstrap Icons & JS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
